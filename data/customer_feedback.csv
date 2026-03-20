@@ -1,0 +1,76 @@
+order_id,customer_feedback,rating,delivery_time,issue_type,region
+ORD-10001,"The serum arrived 4 days late and the box was completely crushed. Very disappointed.",2,9,Late Delivery,Mumbai
+ORD-10002,"Loved the face wash! Arrived quickly and packaging was perfect.",5,3,None,Delhi
+ORD-10003,"I received a foundation shade that doesn't match what I ordered. Please fix this.",2,5,Wrong Item Shipped,Bangalore
+ORD-10004,"Delivery was on time but the moisturizer bottle was leaking inside the package.",3,4,Damaged Product,Chennai
+ORD-10005,"Excellent customer service and fast shipping. Will order again!",5,2,None,Hyderabad
+ORD-10006,"My order took 10 days to arrive and nobody responded to my support emails.",1,10,Late Delivery,Pune
+ORD-10007,"The sunscreen was well packaged and arrived in 3 days. Great experience.",5,3,None,Mumbai
+ORD-10008,"Got the wrong lipstick color. The packaging was nice but the product is wrong.",2,4,Wrong Item Shipped,Delhi
+ORD-10009,"Tracking showed delivered but I never received my package. Very frustrating.",1,8,Late Delivery,Bangalore
+ORD-10010,"Product quality is excellent but delivery took way too long.",3,11,Late Delivery,Chennai
+ORD-10011,"Serum spilled inside the box due to broken cap. Need a refund.",2,5,Damaged Product,Hyderabad
+ORD-10012,"Super fast delivery and the product is amazing. Totally recommend!",5,2,None,Pune
+ORD-10013,"Customer support was rude when I called to complain about my late order.",2,7,Poor Customer Support,Mumbai
+ORD-10014,"The toner arrived with a dented can. Not usable.",2,4,Damaged Product,Delhi
+ORD-10015,"Order arrived on time but the packaging had no bubble wrap and the glass bottle broke.",1,4,Packaging Issue,Bangalore
+ORD-10016,"Wonderful product! Fast shipping and great quality facial oil.",5,3,None,Chennai
+ORD-10017,"Received expired products. This is a health hazard.",1,5,Damaged Product,Hyderabad
+ORD-10018,"Delivery was delayed by 6 days. No update from customer support.",2,9,Late Delivery,Pune
+ORD-10019,"Everything was perfect. Package was sealed and the eye cream is fantastic.",5,2,None,Mumbai
+ORD-10020,"The order was supposed to arrive Monday. It is Friday and still nothing.",1,9,Late Delivery,Delhi
+ORD-10021,"Wrong shade of blush delivered. Ordered coral - received pink instead.",3,4,Wrong Item Shipped,Bangalore
+ORD-10022,"Packaging was intact and the body lotion smells amazing!",5,3,None,Chennai
+ORD-10023,"Support team kept putting me on hold for 45 minutes. Issue still unresolved.",2,5,Poor Customer Support,Hyderabad
+ORD-10024,"My lipstick arrived melted and was not temperature controlled.",2,6,Damaged Product,Pune
+ORD-10025,"Received the right product but it was shrink-wrapped too tightly and cracked the bottle.",3,4,Packaging Issue,Mumbai
+ORD-10026,"Delivery was fast and the face scrub works wonderfully.",5,2,None,Delhi
+ORD-10027,"Ordered 3 items and only received 2. Missing my vitamin C serum.",2,5,Wrong Item Shipped,Bangalore
+ORD-10028,"Dropped calls twice when trying to reach support. The chat bot is useless.",2,0,Poor Customer Support,Chennai
+ORD-10029,"Package was delivered to the wrong address. Took 3 days to resolve.",1,7,Late Delivery,Hyderabad
+ORD-10030,"The hair mask is excellent! Arrived in 2 days with great packaging.",5,2,None,Pune
+ORD-10031,"Outer box was fine but the inner product seal was broken. Concerned about hygiene.",2,4,Packaging Issue,Mumbai
+ORD-10032,"Delayed delivery and then the product arrived damaged. Double failure.",1,8,Late Delivery,Delhi
+ORD-10033,"Love the brand but this time delivery took 8 days. Hope it improves.",3,8,Late Delivery,Bangalore
+ORD-10034,"Best skincare purchase! Arrived within 2 days and packaged beautifully.",5,2,None,Chennai
+ORD-10035,"Support agent was very helpful in resolving my issue quickly. Thank you!",5,4,None,Hyderabad
+ORD-10036,"They sent the wrong version - ordered shampoo and received conditioner.",2,5,Wrong Item Shipped,Pune
+ORD-10037,"Delivery guy left the package in rain. Products were water damaged.",1,5,Damaged Product,Mumbai
+ORD-10038,"Arrived in 3 days with no issues. The night cream is incredible.",5,3,None,Delhi
+ORD-10039,"Support person promised a callback in 2 hours. Never called back.",2,0,Poor Customer Support,Bangalore
+ORD-10040,"The bottle was cracked and the serum leaked all over the other products.",2,4,Damaged Product,Chennai
+ORD-10041,"Fast delivery and all products were in perfect condition. Impressed!",5,2,None,Hyderabad
+ORD-10042,"Package arrived 3 days late and was dented. The brand should use better couriers.",2,8,Late Delivery,Pune
+ORD-10043,"Loved the unboxing experience. The ribbon and card were a nice touch.",5,3,None,Mumbai
+ORD-10044,"The tracking link never worked. Had no idea where my package was for 6 days.",3,9,Late Delivery,Delhi
+ORD-10045,"Order arrived missing one product. Support told me to wait 7 days for resolution.",2,5,Wrong Item Shipped,Bangalore
+ORD-10046,"The face wash is amazing and was delivered in 2 days!",5,2,None,Chennai
+ORD-10047,"Got my sunscreen finally after 12 days. Way too late for a routine skincare item.",1,12,Late Delivery,Hyderabad
+ORD-10048,"Packaging was slammed and the glass dropper broke inside the box.",2,4,Packaging Issue,Pune
+ORD-10049,"Every product I have ordered from Pilgrim has been top quality and always on time.",5,3,None,Mumbai
+ORD-10050,"Received wrong item twice in a month. This is unacceptable quality control.",1,5,Wrong Item Shipped,Delhi
+ORD-10051,"The body butter is fantastic but took 7 days to arrive with no explanation.",3,7,Late Delivery,Bangalore
+ORD-10052,"Quick dispatch and great packaging. Love the de-tan cream.",5,2,None,Chennai
+ORD-10053,"Box was crushed and lotion bottle leaked everywhere. Had to discard everything.",1,5,Damaged Product,Hyderabad
+ORD-10054,"Support resolved my query in under 10 minutes. Great service!",5,3,None,Pune
+ORD-10055,"Delivery delayed due to bad weather - understandable. Product was fine.",3,7,Late Delivery,Mumbai
+ORD-10056,"They sent the wrong version of the serum. I ordered vitamin C and got retinol.",2,4,Wrong Item Shipped,Delhi
+ORD-10057,"Happy with the purchase. On-time delivery and neat packaging.",5,3,None,Bangalore
+ORD-10058,"The courier service used is terrible. Package was left at neighbor's door again.",2,6,Late Delivery,Chennai
+ORD-10059,"The product had a manufacturing defect - the pump doesn't work at all.",2,4,Damaged Product,Hyderabad
+ORD-10060,"Order was stuck in transit for 9 days. Support said they would investigate but no follow up.",1,9,Late Delivery,Pune
+ORD-10061,"Face oil is brilliant. Delivered on time and glass bottle was well protected.",5,3,None,Mumbai
+ORD-10062,"Support team was dismissive when I complained about missing items in my order.",2,0,Poor Customer Support,Delhi
+ORD-10063,"Package was torn open at edges. Visible tape marks suggest it was re-sealed.",2,5,Packaging Issue,Bangalore
+ORD-10064,"Great product and even better delivery speed. 2 days is impressive!",5,2,None,Chennai
+ORD-10065,"Three attempts to contact support. Each time told someone would call me. No one did.",1,0,Poor Customer Support,Hyderabad
+ORD-10066,"The under-eye cream was leaked and dried up. Not usable.",2,5,Damaged Product,Pune
+ORD-10067,"Loved the product and the free samples inside. Package was pristine.",5,3,None,Mumbai
+ORD-10068,"Delivery delayed by the courier partner. Should have expedited after 7 days.",2,10,Late Delivery,Delhi
+ORD-10069,"My order was showing delivered but I was home all day. Lazy delivery agent.",2,5,Late Delivery,Bangalore
+ORD-10070,"The shampoo bar is amazing. Sustainable packaging too. Big fan.",5,3,None,Chennai
+ORD-10071,"Ordered a skincare kit. One item completely missing from box.",2,4,Wrong Item Shipped,Hyderabad
+ORD-10072,"Support chat timed out 3 times before I could explain my issue.",2,0,Poor Customer Support,Pune
+ORD-10073,"Package had no padding inside. The glass face mist bottle shattered completely.",1,4,Packaging Issue,Mumbai
+ORD-10074,"Best customer experience! Got a handwritten note and free samples.",5,2,None,Delhi
+ORD-10075,"Order took 11 days and arrived with cracked product. Extremely unhappy.",1,11,Late Delivery,Bangalore
